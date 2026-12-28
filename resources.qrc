@@ -1,0 +1,13 @@
+<!DOCTYPE RCC>
+<RCC version="1.0">
+    <qresource prefix="/plant">
+        <file>resources/optimal.png</file>
+        <file>resources/drought.png</file>
+        <file>resources/dryair.png</file>
+        <file>resources/overheat.png</file>
+        <file>resources/night.png</file>
+    </qresource>
+    <qresource prefix="/styles">
+        <file>cyberpunk.qss</file>
+    </qresource>
+</RCC>
